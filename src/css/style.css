@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  height: 80vh;
+  background: #f9f9ed;
+}
+
+img {
+  border-radius: 50%;
+  width: 150px;
+}
+
+h1 {
+  color: #7d84b2;
+  text-align: center;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  background: #8e9dcc;
+  width: 200px;
+  height: 30px;
+  border-radius: 4px;
+}
+
+.card {
+  background: #d9dbf1;
+  padding: 30px;
+  text-align: center;
+  margin: auto;
+  max-width: 400px;
+  width: 90%;
+  border-radius: 10px;
+}
+
+.icone {
+  width: 50px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  place-items: center;
+  gap: 5px;
+}
