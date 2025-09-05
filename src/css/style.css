@@ -2,6 +2,7 @@ body {
   margin: 0;
   height: 80vh;
   background: #f9f9ed;
+  place-content: center;
 }
 
 img {
@@ -25,7 +26,7 @@ a {
 
 .card {
   background: #d9dbf1;
-  padding: 30px;
+  padding: 20px;
   text-align: center;
   margin: auto;
   max-width: 400px;
@@ -42,4 +43,12 @@ a {
   grid-template-columns: 1fr 2fr;
   place-items: center;
   gap: 5px;
+}
+
+@media (max-width: 500px) {
+  body {
+    width: 80%;
+    margin: auto;
+    padding: 10px;
+  }
 }
